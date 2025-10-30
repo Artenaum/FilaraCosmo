@@ -1,12 +1,15 @@
+import { Route, Routes } from 'react-router'
 import './App.css'
+import AuthPage from './pages/AuthPage'
 
 function App() {
 
 	return (
 		<>
-		<div>
-			
-		</div>
+			<Routes>
+				<Route path="auth" element={<AuthPage/>}/>
+				<Route path="/"/>
+			</Routes>
 		</>
 	)
 }
